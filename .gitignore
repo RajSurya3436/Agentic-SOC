@@ -1,0 +1,5 @@
+credentials.json
+soc_memory/
+venv/
+__pycache__/
+*.pyc
